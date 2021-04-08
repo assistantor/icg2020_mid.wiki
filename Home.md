@@ -1,4 +1,5 @@
-# 109-2 icg期中報告 2D Car Simulation
+# 109-2 
+# ICG Project A - 2D Car Simulation
 
 ### 組員
 陳皇佐
