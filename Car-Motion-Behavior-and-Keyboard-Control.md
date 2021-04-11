@@ -9,7 +9,7 @@
 > ### 延伸操作：
 * B  　  ： 倒車
 * Space　： 切換車輛
-* Z  　  ： 切換輔助模式
+* Z  　  ： [切換輔助模式](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)
 
 ***
 > ### 嘗試性功能
