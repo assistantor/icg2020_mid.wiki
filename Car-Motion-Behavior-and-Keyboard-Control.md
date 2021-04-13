@@ -26,5 +26,5 @@
 ## 控制邏輯
 由Script - CarGame接受所有輸入。
 
-
+> [Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#總覽)
 > > 撰寫人：陳皇佐
