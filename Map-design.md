@@ -1,3 +1,9 @@
-待補
+## 元素
+> 障礙物  
+> 倒車入庫  
+> 路邊停車  
+> Ｓ行彎道  
+
+![Map](https://github.com/assistantor/icg2020_mid/blob/master/midA-map.png)
 
 撰寫人：待補
