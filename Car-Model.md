@@ -5,15 +5,14 @@ Car 2
 
 
 > ### 基礎特性：
-* 顏色 ： 變色
-* 移動控制 ： 連結頁面
-* 邊界 ：  
-* 碰撞 ：
-* 切換 ：
+* 車輛控制與移動特性 ： [Car Motion Behavior and Keyboard](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control)  
+* 邊界 ： 車體、車輪
+* 碰撞 ： 邊界、障礙物、他車
+* 變色 ： 碰撞（Red）／ 停車（Green）
+* 切換 ： 鏡頭
   
-
 
 ***
 
 > [Back to Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Model#總覽)
-> > 撰寫人：陳皇佐
+> > 撰寫人：許苡蕾
