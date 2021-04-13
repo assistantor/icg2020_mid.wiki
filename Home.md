@@ -9,7 +9,7 @@ b06501064 陳皇佐 ／ b06501019 杜書瑋 ／ r09521516 許苡蕾
 ***
 
 ### 頁面連結 
-* 架構組織 [Structure](https://github.com/assistantor/icg2020_mid/wiki/Structure)  
+* 程式架構 [Structure](https://github.com/assistantor/icg2020_mid/wiki/Structure)  
 * 車輛模型 [Car Model](https://github.com/assistantor/icg2020_mid/wiki/Car-Model)  
 * 車輛控制與移動特性 [Car Motion Behavior and Keyboard](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control)  
 * 碰撞偵測與互動機制 [Collision Detection and Trigger Interaction](https://github.com/assistantor/icg2020_mid/wiki/Collision-Detection-and-Trigger-Interaction)  
