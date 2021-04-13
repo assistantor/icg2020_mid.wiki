@@ -8,5 +8,5 @@
 ![Map](https://github.com/assistantor/icg2020_mid/blob/master/midA-map.png)
 
 ***
-地圖設計：杜書瑋
+地圖設計：杜書瑋  
 撰寫人：待補
