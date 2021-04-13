@@ -26,5 +26,25 @@
 ## 控制邏輯
 由Script - CarGame接受所有輸入。
 
-> [Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#總覽)
+### 控制優先度
+1. 　↓　＞　B　＞　↑　＞　↑ + ←　or → + LeftShift
+> 先判定是否踩剎車，再判定是否踩油門（前進檔或後退檔），最後判定是否甩尾。
+
+2. 　X + ← or →　＞　←　or　→
+> 先判定是否將方向回正，再判定轉向。
+
+3. 　Space　＞　Z
+> 切換車輛將強制解除輔助模式。
+> ※切換車輛會使原車輛依照最後的速度、轉向繼續運行（速度會衰減）。
+
+### 事件優先度
+1. 　Collision　＞　DriveAssist
+> 碰撞事件有最高優先度，若事件發生當下在輔助模式，將強制解除輔助模式。
+2. 　DriveAssist　＞　Trigger
+> 觸發事件不會強制解除輔助模式。
+
+
+***
+
+> [Back to Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#總覽)
 > > 撰寫人：陳皇佐
