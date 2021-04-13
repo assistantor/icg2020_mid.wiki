@@ -15,14 +15,16 @@
 ![SelectCar](https://github.com/assistantor/icg2020_mid/blob/master/gif/SelectCar.gif)
 * Z  　  ： [切換輔助模式](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)
 ![DriveAssist](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist.gif)
-
+* X + ← or →  ： 方向轉正
+![TurnReset](https://github.com/assistantor/icg2020_mid/blob/master/gif/TurnReset.gif)
 ***
 > ### 嘗試性功能
-* ↑(UpArrow) + ←(LeftArrow)　or →(RightArrow) + LeftShift ： 甩尾/飄移
+* ↑ + ←　or → + LeftShift ： 甩尾/飄移
 ![Drifting](https://github.com/assistantor/icg2020_mid/blob/master/gif/Drifting.gif)
 
 ***
 ## 控制邏輯
-待補
+由Script - CarGame接受所有輸入。
+
 
 > > 撰寫人：陳皇佐
