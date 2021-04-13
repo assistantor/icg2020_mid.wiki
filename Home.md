@@ -13,8 +13,8 @@ r09521516 許苡蕾
 ### 頁面連結 
 * 架構組織 [Structure](https://github.com/assistantor/icg2020_mid/wiki/Structure)  
 * 車輛模型 [Car Model](https://github.com/assistantor/icg2020_mid/wiki/Car-Model)  
-* 車輛控制和移動特性 [Car Motion Behavior and Keyboard](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control)  
-* 碰撞偵測和觸動機制 [Collision Detection and Trigger Interaction](https://github.com/assistantor/icg2020_mid/wiki/Collision-Detection-and-Trigger-Interaction)  
+* 車輛控制與移動特性 [Car Motion Behavior and Keyboard](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control)  
+* 碰撞偵測與互動機制 [Collision Detection and Trigger Interaction](https://github.com/assistantor/icg2020_mid/wiki/Collision-Detection-and-Trigger-Interaction)  
 * 介面回饋 [Interface Feedback](https://github.com/assistantor/icg2020_mid/wiki/Interface-Feedback)  
 * 地圖規劃 [Map Design](https://github.com/assistantor/icg2020_mid/wiki/Map-Design)  
 * 停車輔助 [Parking Assistance](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)  
