@@ -1,9 +1,9 @@
 ## 總覽
-Car 1  
-Car 2  
-(照片)
 
+![Car1](https://github.com/assistantor/icg2020_mid/blob/master/gif/car1.png)
+![Car2](https://github.com/assistantor/icg2020_mid/blob/master/gif/car2.png)
 
+  
 > ### 基礎特性
 * 車輛控制與移動特性 ： [Car Motion Behavior and Keyboard](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control)  
   1. 速度  
