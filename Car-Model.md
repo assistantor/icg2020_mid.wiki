@@ -1,11 +1,18 @@
-Car 1：  
-
-Car 2：
-
-
-
+## 總覽
+Car 1  
+Car 2  
+(照片)
 
 
-[ 工作 ]  
-程式：陳皇佐  
-報告：許苡蕾
+> ### 基礎特性：
+* 顏色 ： 變色
+* 移動控制 ： 連結頁面
+* 邊界 ：  
+* 碰撞 ：
+  
+
+
+***
+
+> [Back to Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Model#總覽)
+> > 撰寫人：陳皇佐
