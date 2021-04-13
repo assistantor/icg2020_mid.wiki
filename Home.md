@@ -18,3 +18,5 @@ b06501064 陳皇佐 ／ b06501019 杜書瑋 ／ r09521516 許苡蕾
 * 停車輔助 [Parking Assistance](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)  
 * 停車模擬 [Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
 * 其他 [Others](https://github.com/assistantor/icg2020_mid/wiki/Others)  
+  
+![](https://github.com/assistantor/icg2020_mid/blob/master/gif/home-vedio.gif)
