@@ -9,8 +9,9 @@ Car 2
 * 邊界 ： 車體、車輪
 * 碰撞 ： 邊界、障礙物、他車
 * 變色 ： 碰撞（Red）／ 停車（Green）
-* 切換 ： 鏡頭
-  
+  ![](https://github.com/assistantor/icg2020_mid/blob/master/gif/home-vedio.gif)
+* 切換 ： [Space]切換鏡頭  
+  ![](https://github.com/assistantor/icg2020_mid/blob/master/gif/ShiftCamera.gif)
 
 ***
 
