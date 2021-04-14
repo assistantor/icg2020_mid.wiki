@@ -23,15 +23,14 @@
   
 ![CheckPoint](https://github.com/assistantor/icg2020_mid/blob/master/gif/CheckPoint.gif)
   
-* Parking Check Line
+* Parking Check Line ： [Parking Assistance](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)   
   
 > Car change color (Green) if parking OK  
-> See [Parking Assistance](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)   
 
-* [Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
+[Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
   
 ![ParkingSimulation](https://github.com/assistantor/icg2020_mid/blob/master/gif/ParkingSimulation.gif)
 
 ***
 > [Back to top](https://github.com/assistantor/icg2020_mid/wiki/Collision-Detection-and-Trigger-Interaction#Collision)  
-> > 撰寫人：待補
+> > 撰寫人：陳皇佐、許苡蕾
