@@ -5,7 +5,7 @@
 ***
 
 # 物件反饋
-各物件平時顯示在畫面左下角，惟鏡頭拉近時不顯示。
+各物件平時顯示在畫面右下角，惟鏡頭拉近時不顯示。
 
 * 方向盤
 
@@ -35,20 +35,20 @@
 
 #### TracingCamera LateUpdate
 ```
-        m_Deformation = m_Camera.orthographicSize / m_OrthographicSize;
-        m_DeformationA = Mathf.Max(0, m_Deformation-1);
+     m_Deformation = m_Camera.orthographicSize / m_OrthographicSize;
+     m_DeformationA = Mathf.Max(0, m_Deformation-1);
 
-        WheelSteering.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
-        WheelSteering.transform.position = 
-            new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixWheelSteering.x, fixWheelSteering.y)*m_Deformation;
+     WheelSteering.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
+     WheelSteering.transform.position = 
+         new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixWheelSteering.x, fixWheelSteering.y)*m_Deformation;
         
-        Breaker.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
-        Breaker.transform.position = 
-            new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixBreaker.x, fixBreaker.y)*m_Deformation;
+     Breaker.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
+     Breaker.transform.position = 
+         new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixBreaker.x, fixBreaker.y)*m_Deformation;
 
-        GasPedal.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
-        GasPedal.transform.position = 
-            new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixGasPedal.x, fixGasPedal.y)*m_Deformation;
+     GasPedal.transform.localScale = new Vector3 (1+m_DeformationA, 1+m_DeformationA, 0);
+     GasPedal.transform.position = 
+         new Vector2(this.transform.position.x, this.transform.position.y) + new Vector2 (fixGasPedal.x, fixGasPedal.y)*m_Deformation;
 ```
 ### 方向盤 - 轉角對應
 * 車輛前輪轉角對應方向盤左右轉角各540度(一圈半)。
