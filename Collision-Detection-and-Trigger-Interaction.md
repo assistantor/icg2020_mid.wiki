@@ -6,15 +6,26 @@
 ![Obstacle](https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/roadblock.png)
 
 #### Component 
-> * Box Collider 2D
-> * Rigidbody 2D
-> * ObstacleEntity
+* Box Collider 2D
+* Rigidbody 2D
+* ObstacleEntity
 
 #### 效果呈現
 > 不論與任何物件碰撞，碰撞事件發生時將自身轉為紅色。
   
 ![Obstacle](https://github.com/assistantor/icg2020_mid/blob/master/gif/Obstacle.gif)
-  
+
+> ## 地圖邊界
+
+<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/界2.png" width="500">
+<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/地2.png" width="500">
+
+#### Component 
+* Polygon Collider 2D
+
+#### 效果呈現
+> 僅被動使碰撞車輛變色。
+
 ***
 
 # 觸發事件
@@ -25,9 +36,9 @@
 ![Barrel](https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/barrel.png)
    
 #### Component 
-> * Box Collider 2D
-> > is Trigger
-> * CheckPoint
+* Box Collider 2D 
+ - [x] is Trigger
+* CheckPoint
 
 #### 效果呈現
 > 物件與車輛接觸觸發後執行Destory。
