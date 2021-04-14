@@ -26,7 +26,7 @@
 ![TurnReset](https://github.com/assistantor/icg2020_mid/blob/master/gif/TurnReset.gif)
 ***
 > ### 嘗試性功能
-* (↑ + ←) or (→ + LeftShift) ： 甩尾/飄移
+* ↑ + (← or →) + LeftShift ： 甩尾/飄移
 
 ![Drifting](https://github.com/assistantor/icg2020_mid/blob/master/gif/Drifting.gif)
 
