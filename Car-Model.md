@@ -9,7 +9,7 @@
 * 邊界 ： 車體、車輪
 * 碰撞 ： 邊界、障礙物、他車  
 * 觸發 ： 角錐、停車格  
-* 變色 ： 碰撞（Red）／ 停車成功與觸發角錐（Green）  
+* 變色 ： 碰撞（Red）／ 停車成功與觸發油桶（Green）  
   
   ![](https://github.com/assistantor/icg2020_mid/blob/master/gif/home-vedio.gif)
 * 車輛切換 ： [Space]  
