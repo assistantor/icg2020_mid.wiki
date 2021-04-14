@@ -21,7 +21,7 @@
 * Z  　  ： 切換[輔助模式](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)
 
 ![DriveAssist](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist.gif)
-* X + ← or →  ： 方向轉正
+* X or ← + →  ： 方向轉正
 
 ![TurnReset](https://github.com/assistantor/icg2020_mid/blob/master/gif/TurnReset.gif)
 ***
@@ -35,10 +35,10 @@
 由Script - CarGame接受所有輸入。
 
 ### 控制優先度
-1. 　↓　＞　B　＞　↑　＞　↑ + ←　or → + LeftShift
+1. 　↓　＞　B　＞　↑　＞　↑ + ← or → + LeftShift
 > 先判定是否踩剎車，再判定是否踩油門（前進檔或後退檔），最後判定是否甩尾。
 
-2. 　X　＞　← + →
+2. 　X　or ← + →　＞　← or →
 > 先判定是否將方向回正，再判定轉向。
 
 3. 　Space　＞　Z
