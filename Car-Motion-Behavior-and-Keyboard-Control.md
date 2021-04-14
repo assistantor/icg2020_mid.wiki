@@ -1,4 +1,21 @@
 # 總覽
+
+* [操作](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#操作)
+> * 基礎操作
+> * 延伸操作
+> * 嘗試性功能
+* [控制邏輯](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#控制邏輯)
+> * 控制優先度
+> * 事件優先度
+* [補充](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#補充)
+> * 加速減速
+> * 轉向自動回正
+> * 前輪角度修正
+> * 移動、轉向與甩尾/飄移
+
+***
+# 操作
+
 > ### 基礎操作：
 * ↑ (UpArrow)   ： 前進/加速
 * ↓ (DownArrow) ： 煞車
@@ -31,6 +48,7 @@
 ![Drifting](https://github.com/assistantor/icg2020_mid/blob/master/gif/Drifting.gif)
 
 ***
+
 # 控制邏輯
 由Script - CarGame接受所有輸入。
 
@@ -54,7 +72,7 @@
 
 ***
 # 補充
-本段落補充描述模擬車輛運作之數學模型
+本段落補充描述模擬車輛運作之模型。
 
 ### 加速減速
 踩油門(SpeedUp and Back)給予車輛固定之加速度，剎車(Break)亦是如此。此外，模擬摩擦力之作用，給予一固定之加速度以模擬速度衰減(Decay)。
