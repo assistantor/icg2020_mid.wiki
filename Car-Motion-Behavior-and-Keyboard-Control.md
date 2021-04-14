@@ -102,6 +102,26 @@
     }
 ```
 
+### 轉向自動回正
+不打方向盤只踩油門會使方向盤自動回正。輔助模式下不會觸發此功能。
+
+```
+    public void AutoTurnReset()
+    {
+        if (FrontWheelAngle > 0f)
+        {
+            m_FrontWheelAngle = Mathf.Max(
+                m_FrontWheelAngle - Time.fixedDeltaTime * 0.3f * turnAngularVelocity, 0f);
+        }
+        else
+        {
+            m_FrontWheelAngle = Mathf.Min(
+                m_FrontWheelAngle + Time.fixedDeltaTime * 0.3f * turnAngularVelocity, 0f);
+        }
+        UpdateWheels();
+    }
+```
+
 ### 前輪角度修正
 原轉角&theta;<sub>w</sub>為車之中心軸之轉角，並非左右前輪之實際轉角。
 
