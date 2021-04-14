@@ -30,6 +30,12 @@
 > - [x] 解決方式：
 > > 使用Invoke延遲拉遠，並用CancelInvoke解決短時內多次Collision造成之鏡頭跳動。
 
+### Trigger衝突
+> 狀況描述：
+> > 在停車格上未停好時觸發油桶無法變色。
+> - [ ] 解決方式：
+> > 應可設計觸發事件之優先度。
+
 ***
 
 > [Back To Top](https://github.com/assistantor/icg2020_mid/wiki/Others#衝突筆記)
