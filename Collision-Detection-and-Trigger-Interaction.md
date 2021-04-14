@@ -27,7 +27,7 @@
   
 > Car change color (Green) if parking OK  
 
-[Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
+* [Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
   
 ![ParkingSimulation](https://github.com/assistantor/icg2020_mid/blob/master/gif/ParkingSimulation.gif)
 
