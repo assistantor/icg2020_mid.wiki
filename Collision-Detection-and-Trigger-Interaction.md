@@ -19,8 +19,8 @@
 
 > ## 地圖邊界
 
-<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/界2.png" width="500">
-<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/地2.png" width="500">
+<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/界2.png" width="400">
+<img src="https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/地2.png" width="400">
 
 #### Component 
 * Polygon Collider 2D
