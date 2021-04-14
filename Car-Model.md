@@ -49,4 +49,4 @@
 ***
 
 > [Back to Top](https://github.com/assistantor/icg2020_mid/wiki/Car-Model#總覽)
-> > 撰寫人：許苡蕾
+> > 撰寫人：許苡蕾、陳皇佐
