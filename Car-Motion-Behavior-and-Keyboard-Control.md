@@ -66,30 +66,36 @@
     }
     public void Break()
     {
-        m_Velocity = Mathf.Max(0, m_Velocity - Time.deltaTime * deceleration);
+        m_Velocity = Mathf.Max(0f, m_Velocity - Time.deltaTime * deceleration);
     }
     public void Back()
     {
-        m_Velocity = Mathf.Max(-5f, m_Velocity - Time.deltaTime * deceleration);
+        if(!(Velocity > 0f))
+        {
+            m_Velocity = Mathf.Max(-5f, m_Velocity - Time.deltaTime * acceleration);
+        }
+        else
+        {
+            m_Velocity = Mathf.Max(-5f, m_Velocity - Time.deltaTime * deceleration);
+        }
     }
     public void Decay()
     {
-        if(m_Velocity > 0)
+        if(m_Velocity > 0f)
         {
-            m_Velocity = Mathf.Max(0, m_Velocity - decayVelocity * Time.deltaTime);
+            m_Velocity = Mathf.Max(0f, m_Velocity - decayVelocity * Time.deltaTime);
         }
         else
         {
-            m_Velocity = Mathf.Min(0, m_Velocity + decayVelocity * Time.deltaTime);
+            m_Velocity = Mathf.Min(0f, m_Velocity + decayVelocity * Time.deltaTime);
         }
-       
-        if (m_SideVelocity > 0)
+        if (m_SideVelocity > 0f)
         {
-            m_SideVelocity = Mathf.Max(0, m_SideVelocity - 50 * decayVelocity * Time.deltaTime);
+            m_SideVelocity = Mathf.Max(0, m_SideVelocity - (50f * decayVelocity + 2f * m_SideVelocity) * Time.deltaTime);
         }
         else
         {
-            m_SideVelocity = Mathf.Min(0, m_SideVelocity + 50 * decayVelocity * Time.deltaTime);
+            m_SideVelocity = Mathf.Min(0, m_SideVelocity + (50f * decayVelocity - 2f * m_SideVelocity) * Time.deltaTime);
         }
         m_SideDeltaMovement = m_SideVelocity * Time.fixedDeltaTime;
         m_DeltaMovement = m_Velocity * Time.fixedDeltaTime;
@@ -114,8 +120,8 @@
     }
 ```
 
-### 轉向與甩尾/飄移
-計算出角加速度，求得該幀旋轉角&theda;；計算出加速度，求得該幀位移量d。
+### 移動、轉向與甩尾/飄移
+計算出角加速度，求得該幀旋轉角&theta;<sub>c</sub><sup>'</sup>；計算出加速度，求得該幀位移量d。
 
 先旋轉車體後，再使車體沿轉向後方向行進d。
 
@@ -149,23 +155,22 @@
         switch (direction)
         {
             case "left":
-                m_SideVelocity += 0.05f * m_Velocity;
+                m_SideVelocity += 0.025f * m_Velocity;
                 break;
             case "right":
-                m_SideVelocity += -0.05f * m_Velocity;
+                m_SideVelocity += -0.025f * m_Velocity;
                 break;
             default:
                 Debug.Log("direction error!");
                 break;
         }
-        m_Velocity = Mathf.Max(0, m_Velocity - Time.deltaTime * 0.5f * deceleration);
+        m_Velocity = Mathf.Max(0f, m_Velocity - Time.deltaTime * 0.5f * deceleration);
         m_DeltaMovement = m_Velocity * Time.fixedDeltaTime;
         m_SideDeltaMovement = m_SideVelocity * Time.fixedDeltaTime;
     }
     public void UpdatePosition()
     {
-        Decay();
-        m_TurnAngle = 1 / CarLength *
+        m_TurnAngle = 1f / CarLength *
                 Mathf.Tan(Mathf.Deg2Rad * FrontWheelAngle) *
                 DeltaMovement *
                 Mathf.Rad2Deg;
@@ -174,8 +179,8 @@
 
         this.transform.Translate(Vector3.up * DeltaMovement + 
             Vector3.right * m_SideDeltaMovement);
-
-        Debug.Log(m_SideDeltaMovement);
+        Debug.Log(m_SideVelocity);
+        Decay();
     }
 ```
 ***
