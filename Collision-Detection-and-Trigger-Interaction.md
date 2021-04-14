@@ -1,5 +1,7 @@
 # 碰撞事件
-車輛與任何物件碰撞皆會使自身轉為紅色。
+車輛與任何物件碰撞皆會使自身轉為紅色，並將鏡頭拉近；離開後延遲1秒再將鏡頭拉回。
+
+![Collision](https://github.com/assistantor/icg2020_mid/blob/master/gif/Collision.gif)
 
 > ## 路障
 
