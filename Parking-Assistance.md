@@ -16,8 +16,14 @@
 
 ### 拉近鏡頭
 > 便於操作。
+> 
 > 當車速過快時取消拉近。
-> 拉近時將鏡頭重新定位
+> 
+> 拉近時將鏡頭重新定位。
+
+![Drive Assist 3](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist_3.gif)
+
+![Drive Assist 4](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist_4.gif)
 
 ***
 
@@ -27,10 +33,6 @@
 * 透過[修正前輪角度](https://github.com/assistantor/icg2020_mid/wiki/Car-Motion-Behavior-and-Keyboard-Control#%E5%89%8D%E8%BC%AA%E8%A7%92%E5%BA%A6%E4%BF%AE%E6%AD%A3)使前輪角度對準迴轉中心。
 * 將輔助線掛在前後輪之下(作為其子物件)，控制線段位置即可使其交會於迴轉中心。
 * 配合鍵盤控制輔助模式開啟與否，決定是否顯示。
-
-![Drive Assist 3](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist_3.gif)
-
-![Drive Assist 4](https://github.com/assistantor/icg2020_mid/blob/master/gif/DriveAssist_4.gif)
 
 #### DriveAssist
 ```
