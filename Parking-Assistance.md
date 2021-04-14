@@ -82,9 +82,6 @@
             // Turn off the function when Select another car.
             DriveAssistanceOff();
         }
-
-        Debug.Log(m_TargetObject.IsCameraZoomIn);
-
         if (m_TargetObject.IsCameraZoomIn || driveAssistance)
         {
             if (m_TargetObject.Velocity < 5)
@@ -93,7 +90,6 @@
                 return;
             }
         }
-
         Invoke("CameraSize", 0.3f);
 ```
 ***
