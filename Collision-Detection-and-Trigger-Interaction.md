@@ -1,32 +1,37 @@
 ## Collision
 > ### 物件介紹
-* Obstacle
+* Roadblock Obstacle
 
 ![Obstacle](https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/roadblock.png)
-
+   
+> Car/Obstacle change color (Red) if collide roadblock   
+> Car change color (Red) if collide road boundary
+  
 ![Obstacle](https://github.com/assistantor/icg2020_mid/blob/master/gif/Obstacle.gif)
-
+  
 ***
 
 ## Trigger
 
 > ### 物件介紹
-* Check Point
+* Barrel Check Point
 
 ![Barrel](https://github.com/assistantor/icg2020_mid/blob/master/Assets/Images/barrel.png)
    
 > Car change color (Green) if trigger 
-> Barrel object destroy 
+> Barrel object destroy  
   
 ![CheckPoint](https://github.com/assistantor/icg2020_mid/blob/master/gif/CheckPoint.gif)
-
-* [Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)
+  
+* Parking Check Line
   
 > Car change color (Green) if parking OK  
-> Car change color (Red) if collide 
+> See [Parking Assistance](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance)   
+
+* [Parking Simulation](https://github.com/assistantor/icg2020_mid/wiki/Parking-Simulation)  
   
 ![ParkingSimulation](https://github.com/assistantor/icg2020_mid/blob/master/gif/ParkingSimulation.gif)
 
 ***
-> 
+> [Back to top](https://github.com/assistantor/icg2020_mid/wiki/Collision-Detection-and-Trigger-Interaction#Collision)  
 > > 撰寫人：待補
