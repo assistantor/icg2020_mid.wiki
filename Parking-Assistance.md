@@ -1,4 +1,4 @@
-# 總覽
+# 效果呈現
 
 藉由標示前後輪前後輪方向，示意該角度下迴轉中心，輔助判別車輛行進方向。
 
@@ -98,5 +98,5 @@
 ```
 ***
 
-> [Back To Top](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance#總覽)
+> [Back To Top](https://github.com/assistantor/icg2020_mid/wiki/Parking-Assistance#效果呈現)
 > > 撰寫人：陳皇佐
